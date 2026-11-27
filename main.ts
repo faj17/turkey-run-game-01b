@@ -23,8 +23,13 @@ const CAPS = {
   game_path_max_bytes: 1000,
 };
 
-rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
+// Clear only the entries we write, never the output directory itself: in
+// the grader /output is a mounted writable directory whose parent is
+// read-only, so removing /output itself and recreating it fails.
+for (const name of ['game', 'screenshots', 'dossier.json']) {
+  rmSync(join(outDir, name), { recursive: true, force: true });
+}
 cpSync(join(repoRoot, 'game'), join(outDir, 'game'), { recursive: true });
 cpSync(join(repoRoot, 'screenshots'), join(outDir, 'screenshots'), { recursive: true });
 const dossier = buildDossier(outDir, CAPS);

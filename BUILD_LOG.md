@@ -64,4 +64,8 @@ game/ (10 files), screenshots/ (4 files), dossier.json (390,418 bytes).
 
 - Do NOT push the whole work dir as-is: it still contains `turkey-run-game-01-kit/` (44 MB CLI), which inflated the check snapshot to ~49 MB. The entry repo should contain only game/, screenshots/, vendor/, main.ts, README.md, LICENSE, BUILD_LOG.md.
 - Transcripts must be bundled at submission time (transcripts_present fails without them).
+## Fix 2026-11-27 (run_completes)
+
+The grader rejected the first submission (01a21aea-fffa-7777-aa2e-0ed1b67db121) because `run_completes` failed: main.ts called `rmSync(outDir, { recursive: true, force: true })`, which deleted `/output` itself, and the grader's read-only parent (`/`) prevented recreating it, so the program exited 1. main.ts now clears only `game/`, `screenshots/` and `dossier.json` inside `/output`, never the output directory itself. Verified by running main.ts twice into the same output dir (`MAKEFUN_OUTPUT_DIR=/tmp/turkey-out2`), exit 0 both times, with `game/`, `screenshots/` and `dossier.json` written each time.
+
 - No push/submit was done from this session.
