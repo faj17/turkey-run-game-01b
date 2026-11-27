@@ -1,8 +1,8 @@
 # Turkey Dash: The Great Thanksgiving Escape
 
-[![Prize $250](https://img.shields.io/badge/prize-%24250-orange)](https://make.fun)
-[![Entries close 2026-11-29](https://img.shields.io/badge/entries%20close-2026--11--29-red)](https://make.fun)
-[![Free entry](https://img.shields.io/badge/entry-free-brightgreen)](https://make.fun)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/faj17/turkey-run-game-01b/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/faj17/turkey-run-game-01b/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A 2D canvas escape game: you are a turkey on Thanksgiving morning, and the farmer
 wants you for dinner. Run from the farmyard, through the barn, past the glowing oven
