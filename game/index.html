@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Dash: The Great Thanksgiving Escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2a1a0e; height: 100%; overflow: hidden; }
+  body { display: block; font-family: sans-serif; }
+  #wrap { width: 1280px; max-width: 100vw; margin: 0 auto; }
+  canvas { display: block; width: 100%; height: auto; background: #e8873a; }
+  #hint { color: #ffd76a; text-align: center; font-size: 14px; padding: 8px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Arrows / WASD run &middot; Space jump &middot; J or click dash &middot; H hide in haystacks &middot; M sound &middot; R restart</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
